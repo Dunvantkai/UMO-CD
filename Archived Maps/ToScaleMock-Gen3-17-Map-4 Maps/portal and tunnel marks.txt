@@ -1,0 +1,131 @@
+"Witch Farm" P -17 -625
+"Witch Farm" C to (Purple Tunnel 1 Cm)
+Purple Tunnel 1 Cm (-26 -626) to (Stone Brick Tunnel 1 Cm)
+"Resin Farm" P -30 -374
+"Resin Farm" C to (Purple Tunnel 1 Cm)
+Stone Brick Tunnel 1 Cm (53 -158) to (-114 -159) 
+"Jordan's Outpost" P 53 -184
+"Jordan's Outpost" C to (Stone Brick Tunnel 1 Cm)
+Stone Brick Tunnel 2 Cm (62 -157) to (229 -157)
+"CyberConverter" P 62 -165
+"CyberConverter" C to (Stone Brick Tunnel 2 Cm)
+"Soul Sand" S 229 -157
+Stone Brick Tunnel 3 Cm (-114 -159) to (-256 -159) on (Nether Brick Tunnel 1 Cm)
+Nether Brick Tunnel 1 Cm (-114 -159) to (-114 28) on (Black Stone Tunnel 1 Cm)
+Black Stone Tunnel 1 Cm (Black Stone Tunnel Short 3 Cm) to (-269 28)
+"Peaks" P -269 28
+"Blaze Farm" S -258 24
+"Blaze Farm" S to (Black Stone Tunnel 1 Cm)
+"Aro's" P -259 36
+Black Stone Tunnel Short 1 Cm (-259 36) to (-253 36)
+"Aro's" C to (Black Stone Tunnel Short 1 Cm)
+(Black Stone Tunnel Short 1 Cm)at"-253 36" to (Black Stone Tunnel 1 Cm)
+"Bailey's" P -208 32
+"Bailey's" C to (Black Stone Tunnel 1 Cm)
+Black Stone Tunnel Short 2 Cm (-244 28) to (-224 7)
+"James's Old" P -224 7
+Black Stone Tunnel 2 Cm (-258 11) to (-258 -435)
+(Black Stone Tunnel 2 Cm)AT"-258 11" to (Black Stone Tunnel Short 2 Cm) M(Black Stone)
+"Matt's" P -260 -21
+"Matt's" C to (Black Stone Tunnel 2 Cm)
+Stone Brick Tunnel (4) Cm (-258 627) to (-258 -436)
+"Dye Farm" P -255 -509
+"Dye Farm" C to (Stone Brick Tunnel 4 Cm)
+"Sand Farm" P -286 -627
+"Sand Farm" C to (Stone Brick Tunnel 4 Cm)
+Stone Brick Tunnel Short 1 Cm (-259 -508) to (-302 -508) on (Stone Brick Tunnel 4 Cm)
+"Slime Farm" P -302 -534
+"Slime Farm" C to (Stone Brick Tunnel Short 1 Cm) 
+Stone Brick Tunnel Short 2 Cm (-258 -436) to (-217 -436) on (Stone Brick Tunnel 4 Cm)
+"Map Art" P -217 -436
+"Map Art C to (Stone Brick Tunnel Short 2 Cm)
+Nether Brick Tunnel 2 Cm (-217 -310) to (-217 -436) on (Stone Brick Tunnel Short 2 Cm)
+Nether Brick Tunnel Short 1 Cm (-217 -310) to (-251 -311) on (Nether Brick Tunnel 3 Cm)
+Nether Brick Tunnel 3 Cm (-251 -311) to (-251 -161) on (Stone Brick Tunnel 3 Cm)
+"Ice" P -249 -307
+"Ice" C to (Nether Brick Tunnel 3 Cm)
+(Nether Brick Tunnel 3 Cm)AT"-251 -309" to (Black Stone Tunnel 2 Cm) M(Black Stone)
+"Nether Roof" S -145 -130
+"Nether Roof" C to (Stone Brick Tunnel 3)
+"Carnarvon Castle" P -121 -152
+"Carnarvon Castle" C to (Nether Brick Tunnel 1 Cm)
+"Melon Farm" P -91 -147
+"Melon Farm" C to (Nether Brick Tunnel 1 Cm)
+Nether Brick Tunnel Short 2 Cm (-43 -152) to (Nether Brick Tunnel 1 Cm)
+"End Portal" P -43 -176
+"End Portal" C to (Nether Brick Tunnel Short 2 Cm)
+Nether Brick Tunnel 4 Cm (-198 -36) to (Nether Brick Tunnel 1 Cm)
+Black Stone Tunnel 3 Cm (-198 -36) to (Black Stone Tunnel 1 Cm)
+"Iron Farm" P -198 39
+"Iron Farm" C to (Black Stone Tunnel 3 Cm)
+"Concrete Converter" P -156 -42
+"Concrete Converter" C to (Nether Brick Tunnel 4 Cm)
+"Creeper Farm" P -156 -12
+"Creeper Farm" C to (Nether Brick Tunnel 4 Cm)
+Purple Tunnel Short 1 Cm (-175 -90) to (Nether Brick Tunnel 4 Cm)
+"Shulker Farm" P -175 -91
+"Shulker Farm" C to (Purple Tunnel Short 1 Cm)
+Black Stone Tunnel Short 3 Cm (-26 -30) to (31 -30) 
+(Black Stone Tunnel Short 3 Cm)AT"-26 -30" to (Stone Brick Tunnel 1 Cm) M(Stone Brick)
+"Mangrove" P 31 -21
+"Mangrove" C to (Black Stone Tunnel Short 3 Cm)
+"Spawn" P -5 -3
+"Spawn" C to (Black Stone Tunnel Short 3 Cm)
+Black Stone Tunnel 4 Cm (-14 65) to (Black Stone Tunnel Short 3 Cm)
+"Skeleton Farm" P -22 -27
+"Skeleton Farm" C to (Black Stone Tunnel Short 3 Cm)
+"Turtle Farm" P -53 21
+"Turtle Farm" C to (Black Stone Tunnel 1 Cm)
+"Matt's Old" P -11 50
+"Matt's Old" C to (Black Stone Tunnel 4)
+"Nexus" P -14 66
+"Nexus" C to (Black Stone Tunnel 4)
+Stone Brick Tunnel 5 Cm (-114 64) to (Black Stone Tunnel 4)
+Stone Brick Tunnel 6 Cm (-114 64) to (Black Stone Tunnel 4)
+"Glow Squid Farm" P -46 66
+"Glow Squid Farm" C to (Stone Brick Tunnel 6 Cm)
+Basalt Tunnel Short 1 Cm (14 64) to (Black Stone Tunnel 4)
+"Trading Hall" P 6 70
+"Trading Hall" C to (Basalt Tunnel Short 1 Cm)
+Stone Brick Tunnel 7 Cm (13 1090) to (Basalt Tunnel Short 1 Cm)
+"Taran's" P 15 284
+"Taran's" C to (Stone Brick Tunnel 7 Cm)
+Stone Brick Tunnel 8 Cm (Stone Brick Tunnel 7 Cm) to (-191 1090)
+"James's" P -191 1090
+"James's" C to (Stone Brick Tunnel 8 Cm)
+Ice Motorway 1 Cm (-64 -131) to (-550 -131)
+Ice Motorway 2 Cm (Ice Motorway 1 Cm) to (-64 -85)
+"Magma Cube Farm" P -64 -85
+"Magma Cube Farm" C to (Ice Motorway 2 Cm)
+"Gold Farm" P -550 -150
+"Gold Farm" C to (Ice Motorway 1 Cm)
+"Auto-Barter" P (-566 -131)
+"Auto-Barter" C to (Ice Motorway 1 Cm)
+"Deep Dark" P -64 -627
+"Deep Dark" C to (Ice Motorway 1 Cm)
+
+"" P X,Y
+"" S X,Y
+"" C to (Cm) 
+Cm (X,Y) to (X,Y)
+(Cm)AT"" to (Cm) M()
+
+M= What its made from
+Cm= is a main line tunnel
+C=conection line
+P= portal
+S= stop
+AT= at ponit
+""= is the name of P or S
+
+Ice Motorway 2 Cm () to ()
+Black Stone Tunnel 4 Cm () to ()
+Stone Brick Tunnel 6 Cm () to ()
+Purple Tunnel 1 Cm () to ()
+Nether Brick Tunnel 4 Cm () to ()
+
+Stone Brick Tunnel Short 2 Cm () to ()
+Black Stone Tunnel Short 3 Cm () to ()
+Nether Brick Tunnel Short 2 Cm () to ()
+Purple Tunnel Short 1 Cm () to ()
+Basalt Tunnel Short 2 Cm () to ()
